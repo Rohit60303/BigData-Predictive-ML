@@ -65,6 +65,10 @@ PROJECTFOLDER/
 
 Dataset used: YouTube Trending Videos (India)
 
+Due to file size limitations, the dataset is not included in this repository.
+
+Please download the dataset and place `INvideos.csv` in the project root folder before running the notebook.
+
 ---
 
 ## ✅ Deliverable
